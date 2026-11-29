@@ -212,12 +212,21 @@ solutionDesc.addEventListener("change", (e) => {
 })
 
 submitBtn.addEventListener("submit", (e) => {
-  isValid(validateForm());
+  let submit = isValid(validateForm());
+  if (!submit) {
+    for (let obj in validateForm()) {
+      if (validateForm()[obj]){
+        document.getElementById(obj).style.border = "4px solid green";
+      } else {
+        document.getElementById(obj).style.border = "4px solid red";
+      }
+    }
+  }
 })
 
 
 
-console.log(validateForm())
+// console.log(validateForm())
 
 
 
