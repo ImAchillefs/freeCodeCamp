@@ -1,0 +1,32 @@
+html,
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+#pad-bank {
+  display: flex;
+  flex-wrap: wrap;
+  width: 12rem;
+}
+
+.drum-pad {
+  width: 4rem;
+  height: 4rem;
+  background-color:#171740;
+  color: #f7f7f7;
+}
+
+.drum-pad:hover, .drum-pad:active {
+  background-color:#f7f7f7;
+  color: #171740;
+}
+
+#display {
+  border: 1px solid #171740;
+  width: 12rem;
+  background-color: #171740;
+  color: #f7f7f7;
+  padding: 0.5rem 1rem;
+}
